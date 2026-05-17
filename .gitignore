@@ -1,0 +1,34 @@
+# 환경·인증
+.env
+.env.*
+*.token
+*.key
+secrets/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# 에디터·IDE
+.vscode/
+.idea/
+*.swp
+
+# 노드
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 빌드 산출물
+dist/
+build/
+
+# 민감 데이터 (실계좌·개인정보·내부전략)
+private/
+confidential/
